@@ -1,0 +1,78 @@
+/* ===== selected work: card deck (option 1), scroll-driven ===== */
+.deck-track { position: relative; }
+.deck { position: sticky; outline: none; }
+.deck:focus-visible { outline: 2px solid var(--ink); outline-offset: 10px; border-radius: 12px; }
+.deck-stack {
+  position: relative;
+  margin: 2.6rem 0 1.75rem;          /* room for the cards peeking above */
+  aspect-ratio: 448 / 237;
+  touch-action: pan-y;               /* vertical scroll still works on phones */
+  user-select: none;
+  -webkit-user-select: none;
+}
+.deck-card {
+  position: absolute; inset: 0;
+  padding: 5px;
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: 0 0 0 1px var(--line), 0 10px 28px -12px rgba(var(--shade), .28);
+  transform-origin: 50% 85%;
+  transition: transform .62s var(--ease), opacity .45s var(--ease), box-shadow .3s;
+  will-change: transform;
+}
+.deck-card .tile { width: 100%; height: 100%; aspect-ratio: auto; border-radius: 8px; }
+.deck-card.is-front { cursor: grab; }
+.deck-card.is-dragging { cursor: grabbing; box-shadow: 0 0 0 1px var(--line), 0 22px 40px -14px rgba(var(--shade), .35); }
+.deck-card.is-leaving { transition: transform .42s cubic-bezier(.55, 0, .7, .4), opacity .42s ease-in; }
+
+.deck-info { display: grid; }
+.deck-panel {
+  grid-area: 1 / 1;
+  opacity: 0; translate: 0 -8px; visibility: hidden;
+  transition: opacity .25s ease, translate .3s var(--ease), visibility 0s .3s;
+}
+.deck-panel.is-active {
+  opacity: 1; translate: 0 0; visibility: visible;
+  transition: opacity .5s var(--ease) .14s, translate .6s var(--ease) .14s, visibility 0s;
+}
+.deck-panel.is-active.from-left { animation: panel-in-down .6s var(--ease) .1s both; }
+@keyframes panel-in-down { from { opacity: 0; translate: 0 -12px; } }
+.deck-panel .work-head { margin-bottom: 1rem; }
+
+.deck-foot { display: flex; align-items: center; justify-content: space-between; margin-top: 1.75rem; }
+.deck-count { display: flex; align-items: baseline; font-variant-numeric: tabular-nums; color: var(--faint); }
+.deck-cur { display: inline-grid; overflow: hidden; height: 1.5em; color: var(--ink); }
+.deck-cur > span { grid-area: 1 / 1; }
+.deck-cur .in-up { animation: roll-in-up .45s var(--ease) both; }
+.deck-cur .out-up { animation: roll-out-up .45s var(--ease) both; }
+.deck-cur .in-down { animation: roll-in-down .45s var(--ease) both; }
+.deck-cur .out-down { animation: roll-out-down .45s var(--ease) both; }
+@keyframes roll-in-up { from { translate: 0 100%; } }
+@keyframes roll-out-up { to { translate: 0 -100%; } }
+@keyframes roll-in-down { from { translate: 0 -100%; } }
+@keyframes roll-out-down { to { translate: 0 100%; } }
+.deck-of { white-space: pre; }
+.deck-nav { display: flex; gap: .5rem; }
+.deck-btn {
+  width: 44px; height: 44px; display: grid; place-items: center;
+  border-radius: 12px; border: 1px solid var(--line); background: #fff; color: var(--ink); cursor: pointer;
+  transition: background .2s, transform .2s var(--ease), border-color .2s;
+}
+.deck-btn:hover { border-color: #d8d8d4; }
+.deck-btn:active { transform: scale(.94); }
+.deck-btn--primary { background: #000; border-color: #000; color: #fff; }
+.deck-btn--primary:hover { background: #222; border-color: #222; }
+.deck-btn svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+
+/* progress dots replace the arrow buttons */
+.deck-progress { display: flex; align-items: center; gap: 2px; }
+.deck-dot { width: 22px; height: 28px; display: grid; place-items: center; border: 0; padding: 0; background: none; cursor: pointer; }
+.deck-dot i { width: 6px; height: 6px; border-radius: 3px; background: var(--track); transition: width .45s var(--ease), background .3s; }
+.deck-dot[aria-selected="true"] i { width: 18px; background: var(--ink); }
+.deck-dot:hover i { background: var(--faint); }
+.deck-dot[aria-selected="true"]:hover i { background: var(--ink); }
+
+@media (prefers-reduced-motion: reduce) {
+  .deck-card, .deck-card.is-leaving, .deck-panel, .deck-panel.is-active { transition: none; }
+  .deck-panel.is-active.from-left, .deck-cur > span { animation: none; }
+}

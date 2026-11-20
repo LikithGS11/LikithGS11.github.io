@@ -1,0 +1,60 @@
+/* ===== dark theme =====
+   Follows the visitor's system setting unless they pick one with the dock toggle
+   (stored as data-theme on <html>). */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #141412;
+  --under: #0c0c0b;
+  --ink: #f2f0ea;
+  --text: #d0cec7;
+  --muted: #9c9a92;
+  --faint: #6f6f6b;
+  --line: #282724;
+  --surface: #1b1b19;
+  --soft: #171715;
+  --hover: #1e1e1d;
+  --rule: #3a3a37;
+  --track: #30302e;
+  --shade: 0, 0, 0;
+  --dock-bg: #f2f0ea; --dock-fg: #0a0a0a; --dock-sub: #8a8a86; --dock-hover: rgba(0, 0, 0, .07); --dock-back: #e2e2de; --dock-ring: rgba(0, 0, 0, .1);
+  --window: rgba(24, 24, 23, .9); --window-dot: #3c3c39;
+  --f-back: linear-gradient(#3b3b39, #333331); --f-tab: #3b3b39;
+  --f-paper: linear-gradient(#2c2c2a, #242423); --f-paper-edge: #262625; --f-paper-edge2: #1f1f1e;
+  --f-front: linear-gradient(170deg, #4a4a47 0%, #3d3d3a 55%, #353533 100%); --f-label: #ecece8;
+  --ic-s: 55%; --ic-l: 72%; --icbg-s: 30%; --icbg-l: 18%;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --page: #141412;
+    --under: #0c0c0b;
+    --ink: #f2f0ea;
+    --text: #d0cec7;
+    --muted: #9c9a92;
+    --faint: #6f6f6b;
+    --line: #282724;
+    --surface: #1b1b19;
+    --soft: #171715;
+    --hover: #1e1e1d;
+    --rule: #3a3a37;
+    --track: #30302e;
+    --shade: 0, 0, 0;
+    --dock-bg: #f2f0ea; --dock-fg: #0a0a0a; --dock-sub: #8a8a86; --dock-hover: rgba(0, 0, 0, .07); --dock-back: #e2e2de; --dock-ring: rgba(0, 0, 0, .1);
+    --window: rgba(24, 24, 23, .9); --window-dot: #3c3c39;
+    --f-back: linear-gradient(#3b3b39, #333331); --f-tab: #3b3b39;
+    --f-paper: linear-gradient(#2c2c2a, #242423); --f-paper-edge: #262625; --f-paper-edge2: #1f1f1e;
+    --f-front: linear-gradient(170deg, #4a4a47 0%, #3d3d3a 55%, #353533 100%); --f-label: #ecece8;
+    --ic-s: 55%; --ic-l: 72%; --icbg-s: 30%; --icbg-l: 18%;
+  }
+}
+
+/* the theme button swaps sun and moon */
+.theme-ic-moon { display: none; }
+:root[data-theme="dark"] .theme-ic-sun { display: none; }
+:root[data-theme="dark"] .theme-ic-moon { display: block; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .theme-ic-sun { display: none; }
+  :root:not([data-theme="light"]) .theme-ic-moon { display: block; }
+}
+.theme-ic-sun, .theme-ic-moon { transition: rotate .5s var(--ease); }
+[data-theme-toggle]:active svg { rotate: 30deg; }
