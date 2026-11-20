@@ -1,0 +1,98 @@
+/* ===== typography =====
+   Fraunces for titles and names, Geist for reading, Geist Mono for small labels
+   (dates, counters, tags). */
+
+:root {
+  --display: "Fraunces", Georgia, serif;
+  --body: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --display-weight: 380;
+  --display-track: -0.012em;
+  --title-size: 1.75rem;      /* section titles */
+  --name-size: 1.2rem;        /* project names, roles, degrees */
+  --label-track: .08em;
+}
+
+/* ---- base ---- */
+body { font-family: var(--body); font-size: 17px; line-height: 1.68; }
+.content { width: min(30rem, 100% - 2rem); }
+.section { padding-top: 8.5rem; }
+
+/* ---- section titles: big display face, the number becomes a small mono label ---- */
+.section-title {
+  font-family: var(--display);
+  font-size: var(--title-size);
+  font-weight: var(--display-weight);
+  letter-spacing: var(--display-track);
+  line-height: 1.15;
+  margin-bottom: 1.6rem;
+}
+.num {
+  font-family: var(--mono);
+  font-size: .72rem;
+  font-weight: 400;
+  letter-spacing: var(--label-track);
+  top: .55em;
+  right: calc(100% + 1rem);
+}
+.num::before { content: "0"; }
+
+/* ---- hero ---- */
+.role-line {
+  font-family: var(--mono);
+  font-size: .74rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: .7rem;
+}
+.hero-text { font-size: 1.05rem; line-height: 1.6; }
+
+/* ---- about: first sentence as a lead line ---- */
+#about .section-body > p:first-child {
+  font-family: var(--display);
+  font-size: 1.45rem;
+  line-height: 1.35;
+  font-weight: var(--display-weight);
+  letter-spacing: var(--display-track);
+  color: var(--ink);
+}
+#about .section-body > p:first-child + p { margin-top: 1.25rem; }
+
+/* ---- names: projects, roles, degrees ---- */
+.work-title, .tl-role, .life-main, .w-title {
+  font-family: var(--display);
+  font-weight: var(--display-weight);
+  letter-spacing: var(--display-track);
+}
+.work-title, .tl-role { font-size: var(--name-size); line-height: 1.3; color: var(--ink); }
+.life-main { font-size: 1.1rem; color: var(--ink); }
+.w-title { font-size: 1.05rem; }
+
+/* ---- labels: dates, counters, tags, small headings ---- */
+.tl-date, .life-date, .life-years li, .deck-count, .mq-label, .work-sub, .w-stack, .colophon {
+  font-family: var(--mono);
+  font-size: .72rem;
+  letter-spacing: var(--label-track);
+  text-transform: uppercase;
+}
+.tl-date { margin-bottom: .4rem; }
+.work-sub { margin-top: .15rem; }
+.deck-count { font-size: .8rem; }
+.life-years li { letter-spacing: .02em; }
+.tl-tags li { font-family: var(--mono); font-size: .68rem; letter-spacing: .02em; padding: .45rem .65rem; }
+.tl-more { font-family: var(--mono); font-size: .72rem; letter-spacing: var(--label-track); text-transform: uppercase; }
+.mq-row li { font-size: .84rem; }
+.tl-org, .life-sub { font-size: .95rem; }
+.tl-sum { margin-top: .6rem; }
+.life-item { grid-template-columns: 8.5rem 1fr; padding-block: .85rem; }
+
+@media (max-width: 640px) {
+  body { font-size: 16px; }
+  .content { width: calc(100% - 2rem); }
+  .section { padding-top: 6rem; }
+  :root { --title-size: 1.55rem; }
+  .num { display: block; position: static; margin-bottom: .5rem; }
+  #about .section-body > p:first-child { font-size: 1.3rem; }
+  .life-item { grid-template-columns: 1fr; }
+}

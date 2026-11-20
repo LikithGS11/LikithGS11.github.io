@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Likith G S — AI/ML Engineer</title>
+  <meta name="description" content="Likith G S is an AI/ML engineer in Bengaluru working on computer vision, anomaly detection, LLM chatbots and RAG systems.">
+  <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..600&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/deck.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/type.css">
+  <script>
+    document.documentElement.classList.add('js');
+    // apply a saved theme choice before first paint, so there is no flash
+    try { var t = localStorage.getItem('theme'); if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#about">Skip to content</a>
+
+  <div class="sheet" id="sheet">
+    <!-- ============ HERO ============ -->
+    <header class="hero" id="top">
+      <canvas class="ring" id="ring" aria-hidden="true"></canvas>
+      <div class="hero-copy">
+        <h1 class="signature"><span class="sr-only">Likith G S</span><span aria-hidden="true">Likith</span></h1>
+        <p class="hero-text">
+          <span class="role-line"><span class="role" id="role" data-roles="AI/ML Engineer|Computer Vision Engineer|LLM Developer">AI/ML Engineer</span></span>
+          Building AI that sees and understands, and LLM tools that make complex problems simple.
+        </p>
+      </div>
+    </header>
+
+    <main class="content">
+      <!-- 1 ABOUT -->
+      <section class="section" id="about" aria-labelledby="h-about">
+        <h2 class="section-title" id="h-about"><span class="num">1</span>About</h2>
+        <div class="section-body">
+          <p>I work on computer vision and language models.</p>
+          <p>On the vision side, that's detection, tracking and segmentation on live video, plus anomaly detection that learns what normal looks like and flags anything that isn't. On the language side, it's chatbots and RAG systems that answer from real documents and show where each answer came from.</p>
+          <p>The part I care about most is what happens after the demo: making it fast, running it locally when it has to, and making sure it holds up on real data.</p>
+        </div>
+      </section>
+
+      <!-- 2 SELECTED WORK -->
+      <section class="section" id="work" aria-labelledby="h-work">
+        <h2 class="section-title" id="h-work"><span class="num">2</span>Selected work</h2>
+        <div class="section-body">
+          <article class="work">
+            <div class="work-head">
+              <img class="work-icon" data-sphere="10" alt="" width="36" height="36">
+              <div>
+                <h3 class="work-title"><a href="https://github.com/LikithGS11" target="_blank" rel="noopener noreferrer">RAG HR Chatbot<span class="ext" aria-hidden="true">↗</span></a></h3>
+                <p class="work-sub">Retrieval-augmented generation · Sep 2025</p>
+              </div>
+            </div>
+            <p>An HR assistant that answers policy questions from company documents. Documents are indexed with FAISS vector search and re-ranked with BM25, then Groq LLM writes a context-aware answer in a Streamlit interface. Containerised with Docker.</p>
+            <!-- To use a real screenshot, replace this <figure> with <img class="shot" src="assets/work/rag.png" alt="…"> -->
+            <div class="gallery">
+              <figure class="tile" data-tile="2">
+                <div class="window"><div class="dots"><i></i><i></i><i></i></div><p class="w-title">RAG HR Chatbot</p><p class="w-stack">Python · Streamlit · FAISS · BM25 · Groq LLM · Docker</p></div>
+              </figure>
+            </div>
+          </article>
+
+          <article class="work">
+            <div class="work-head">
+              <img class="work-icon" data-sphere="9" alt="" width="36" height="36">
+              <div>
+                <h3 class="work-title"><a href="https://github.com/LikithGS11" target="_blank" rel="noopener noreferrer">VisionAI<span class="ext" aria-hidden="true">↗</span></a></h3>
+                <p class="work-sub">Assistive computer vision · Apr 2025</p>
+              </div>
+            </div>
+            <p>An assistive app for visually impaired users. Real-time object detection with YOLOv8 and OpenCV, OCR for reading text and voice feedback, in a Streamlit interface tuned to run in real time on standard hardware.</p>
+            <div class="gallery">
+              <figure class="tile" data-tile="0">
+                <div class="window"><div class="dots"><i></i><i></i><i></i></div><p class="w-title">VisionAI</p><p class="w-stack">Python · YOLOv8 · OpenCV · OCR · Streamlit</p></div>
+              </figure>
+            </div>
+          </article>
+
+          <article class="work">
+            <div class="work-head">
+              <img class="work-icon" data-sphere="8" alt="" width="36" height="36">
+              <div>
+                <h3 class="work-title"><a href="https://github.com/LikithGS11" target="_blank" rel="noopener noreferrer">Lead Management Automation<span class="ext" aria-hidden="true">↗</span></a></h3>
+                <p class="work-sub">Workflow automation · Nov 2025</p>
+              </div>
+            </div>
+            <p>An end-to-end lead workflow across Google Forms, Sheets, Gmail and Calendar through Zapier. Custom lead scoring for segmentation and priority routing, conditional email sequences that handle incomplete data and time zones, sales-rep assignment and automated calendar reminders.</p>
+            <div class="gallery">
+              <figure class="tile" data-tile="1">
+                <div class="window"><div class="dots"><i></i><i></i><i></i></div><p class="w-title">Lead Management Automation</p><p class="w-stack">Zapier · Google Forms · Sheets · Gmail · Calendar</p></div>
+              </figure>
+            </div>
+          </article>
+
+          <article class="work">
+            <div class="work-head">
+              <img class="work-icon" data-sphere="11" alt="" width="36" height="36">
+              <div>
+                <h3 class="work-title"><a href="https://github.com/LikithGS11" target="_blank" rel="noopener noreferrer">Cloud Aggregator Dashboard<span class="ext" aria-hidden="true">↗</span></a></h3>
+                <p class="work-sub">Multi-cloud pricing · May 2025</p>
+              </div>
+            </div>
+            <p>One place to compare pricing across AWS, GCP, Oracle, Azure, IBM and DigitalOcean. Live API data is combined with Excel datasets in a modular Python codebase, with an interactive Streamlit dashboard for side-by-side comparison.</p>
+            <div class="gallery">
+              <figure class="tile" data-tile="3">
+                <div class="window"><div class="dots"><i></i><i></i><i></i></div><p class="w-title">Cloud Aggregator Dashboard</p><p class="w-stack">Python · Pandas · OpenPyXL · Streamlit</p></div>
+              </figure>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 3 EXPERIENCE: a rail that draws down as you scroll; each role lights up as the line reaches it -->
+      <section class="section" id="experience" aria-labelledby="h-exp">
+        <h2 class="section-title" id="h-exp"><span class="num">3</span>Experience</h2>
+        <ol class="section-body tl" id="timeline">
+          <li class="tl-rail" aria-hidden="true"><span class="tl-fill"></span></li>
+          <li class="tl-item">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <p class="tl-date">Dec 2025 – Now</p>
+            <h3 class="tl-role">Software Engineer – Machine Learning</h3>
+            <p class="tl-org">EmageSoft · Full-time</p>
+            <p class="tl-sum">Anomaly detection for industrial defects, real-time detection and tracking, and LLM chatbots.</p>
+            <ul class="tl-tags"><li>Anomaly Detection</li><li>Computer Vision</li><li>YOLO / RF-DETR</li><li>SAM2</li><li>vLLM</li></ul>
+            <button type="button" class="tl-more" aria-expanded="false"><span>Details</span><i aria-hidden="true"></i></button>
+            <div class="tl-detail"><div><p>Build visual anomaly detection systems that automatically flag industrial defects in video streams. Develop real-time object detection and tracking pipelines with YOLO and RF-DETR, processing 1080p video at 30+ FPS. Use SAM2 for data annotation and train classification and clustering models. Also build LLM-powered chatbots served with vLLM and Ollama.</p></div></div>
+          </li>
+          <li class="tl-item">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <p class="tl-date">Sep – Nov 2025</p>
+            <h3 class="tl-role">Software Engineer Intern</h3>
+            <p class="tl-org">Codes Minds Software Consultancy · Internship</p>
+            <p class="tl-sum">Automation and FAQ chatbots, and lead-management pipelines.</p>
+            <ul class="tl-tags"><li>Chatbot Development</li><li>Automation</li><li>Zapier</li><li>Lead Management</li></ul>
+            <button type="button" class="tl-more" aria-expanded="false"><span>Details</span><i aria-hidden="true"></i></button>
+            <div class="tl-detail"><div><p>Engineered internal automation chatbots reducing manual communication time across cross-functional teams. Deployed client-facing FAQ chatbots improving customer support response efficiency by 40%. Built end-to-end lead-management pipelines integrating Google Forms, Sheets, Gmail, and Calendar via Zapier. Optimized onboarding workflows with automated follow-ups and lead-scoring logic.</p></div></div>
+          </li>
+          <li class="tl-item">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <p class="tl-date">Apr – Aug 2025</p>
+            <h3 class="tl-role">Research Intern</h3>
+            <p class="tl-org">Connectivity IT Solutions · Internship</p>
+            <p class="tl-sum">Multi-cloud pricing aggregator, and NOC and SOC security research.</p>
+            <ul class="tl-tags"><li>Python</li><li>REST APIs</li><li>Cloud Platforms</li><li>NOC &amp; SOC Security</li></ul>
+            <button type="button" class="tl-more" aria-expanded="false"><span>Details</span><i aria-hidden="true"></i></button>
+            <div class="tl-detail"><div><p>Developed cloud aggregator platform using Python and REST APIs for multi-provider cost comparison. Integrated real-time pricing data from AWS, Azure, Oracle, and GCP into unified dashboard. Researched Network Operations Center (NOC) and Security Operations Center (SOC) best practices. Contributed to cloud infrastructure security framework recommendations.</p></div></div>
+          </li>
+          <li class="tl-item">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <p class="tl-date">Oct 2024 – Mar 2025</p>
+            <h3 class="tl-role">Project Intern</h3>
+            <p class="tl-org">IBM, with Rooman Technologies · Internship</p>
+            <p class="tl-sum">CNN image classification, deep learning and NLP.</p>
+            <ul class="tl-tags"><li>Deep Learning</li><li>Computer Vision</li><li>NLP</li><li>TensorFlow</li></ul>
+            <button type="button" class="tl-more" aria-expanded="false"><span>Details</span><i aria-hidden="true"></i></button>
+            <div class="tl-detail"><div><p>Developed CNN-based image classification models using TensorFlow and Keras. Applied deep learning to computer vision tasks, including object detection and recognition. Worked across supervised and unsupervised learning, NLP, and neural network architectures. Improved model performance through optimization and hyperparameter tuning.</p></div></div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- 4 SKILLS: rows of chips drifting sideways in opposite directions; hover pauses -->
+      <section class="section" id="skills" aria-labelledby="h-skills">
+        <h2 class="section-title" id="h-skills"><span class="num">4</span>Skills</h2>
+        <div class="section-body skills-card">
+          <div class="mq" data-dir="left">
+            <p class="mq-label">Vision</p>
+            <ul class="mq-row"><li>YOLO</li><li>RF-DETR</li><li>SAM2</li><li>OpenCV</li><li>Object detection</li><li>Object tracking</li><li>Anomaly detection</li><li>Image classification</li></ul>
+          </div>
+          <div class="mq" data-dir="right">
+            <p class="mq-label">AI &amp; ML</p>
+            <ul class="mq-row"><li>PyTorch</li><li>TensorFlow</li><li>Scikit-Learn</li><li>NLP</li><li>LLMs</li><li>RAG</li><li>FAISS</li><li>BM25</li><li>LangChain</li><li>Hugging Face</li><li>vLLM</li><li>Ollama</li></ul>
+          </div>
+          <div class="mq" data-dir="left">
+            <p class="mq-label">Backend</p>
+            <ul class="mq-row"><li>Python</li><li>JavaScript</li><li>SQL</li><li>SQLite</li><li>Flask</li><li>Streamlit</li><li>REST APIs</li><li>Zapier</li><li>Google Workspace</li></ul>
+          </div>
+          <div class="mq" data-dir="right">
+            <p class="mq-label">Cloud &amp; tools</p>
+            <ul class="mq-row"><li>AWS</li><li>Azure</li><li>GCP</li><li>Oracle Cloud</li><li>Docker</li><li>Git</li><li>GitHub</li><li>CI/CD basics</li></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5 ELSEWHERE -->
+      <section class="section" id="elsewhere" aria-labelledby="h-else">
+        <h2 class="section-title" id="h-else"><span class="num">5</span>Elsewhere</h2>
+        <div class="section-body">
+          <p>A few other places to find me.</p>
+          <ul class="folders">
+            <li><a class="folder" href="https://github.com/LikithGS11" target="_blank" rel="noopener noreferrer"><span class="f-back"></span><span class="f-paper"></span><span class="f-front"><span class="f-label">GitHub</span></span></a></li>
+            <li><a class="folder" href="https://www.linkedin.com/in/likithgs/" target="_blank" rel="noopener noreferrer"><span class="f-back"></span><span class="f-paper"></span><span class="f-front"><span class="f-label">LinkedIn</span></span></a></li>
+            <li><a class="folder" href="mailto:Likithmanju11@gmail.com"><span class="f-back"></span><span class="f-paper"></span><span class="f-front"><span class="f-label">Email</span></span></a></li>
+            <li><a class="folder" href="https://drive.google.com/uc?export=download&amp;id=1HeLCbZpgx1odJxhe2nA_XKTud23TaDZ2" target="_blank" rel="noopener noreferrer"><span class="f-back"></span><span class="f-paper"></span><span class="f-front"><span class="f-label">Résumé</span></span></a></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 6 EDUCATION: a year ruler; each stage draws in as a bar; hovering an entry highlights its bar -->
+      <section class="section" id="education" aria-labelledby="h-edu">
+        <h2 class="section-title" id="h-edu"><span class="num">6</span>Education</h2>
+        <div class="section-body life" id="lifeline" style="--from: 2018; --to: 2025">
+          <div class="life-ruler" aria-hidden="true">
+            <ol class="life-years"><li>2018</li><li>2019</li><li>2020</li><li>2021</li><li>2022</li><li>2023</li><li>2024</li><li>2025</li></ol>
+            <div class="life-bars">
+              <span class="life-bar" data-k="0" style="--s: 2018; --e: 2019"></span>
+              <span class="life-bar" data-k="1" style="--s: 2019; --e: 2021"></span>
+              <span class="life-bar" data-k="2" style="--s: 2021; --e: 2025"></span>
+            </div>
+          </div>
+          <ol class="life-list">
+            <li class="life-item" data-k="2" tabindex="0">
+              <p class="life-date">2021 – 2025</p>
+              <div><p class="life-main">B.E. Information Science and Engineering</p><p class="life-sub">MVJ College of Engineering · Bengaluru · CGPA 7.8</p></div>
+            </li>
+            <li class="life-item" data-k="1" tabindex="0">
+              <p class="life-date">2019 – 2021</p>
+              <div><p class="life-main">Pre-University, Science</p><p class="life-sub">Sri Saraswathi Vidyaniketan PU College · Bengaluru · 84%</p></div>
+            </li>
+            <li class="life-item" data-k="0" tabindex="0">
+              <p class="life-date">2018 – 2019</p>
+              <div><p class="life-main">Secondary School (SSLC)</p><p class="life-sub">Alvas Education Foundation School · Mangalore · 78%</p></div>
+            </li>
+          </ol>
+        </div>
+      </section>
+    </main>
+
+    <!-- floating navigation pill -->
+    <div class="dock-anchor">
+      <nav class="dock" id="dock" aria-label="Site navigation" data-view="bar">
+        <div class="dock-bar">
+          <a class="dock-btn" href="#top" aria-label="Home" data-home>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V19a1 1 0 0 1-1 1h-4.5v-5.5h-5V20H5a1 1 0 0 1-1-1z"/></svg>
+          </a>
+          <button class="dock-btn" type="button" aria-label="Sections" aria-expanded="false" aria-controls="panel-sections" data-open="sections">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14"/></svg>
+          </button>
+          <button class="dock-btn" type="button" aria-label="Switch to dark mode" data-theme-toggle>
+            <svg class="theme-ic-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg>
+            <svg class="theme-ic-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+          </button>
+          <button class="dock-btn" type="button" aria-label="Socials and email" aria-expanded="false" aria-controls="panel-socials" data-open="socials">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.6"/><path d="M15.6 12v1.4a2.4 2.4 0 0 0 4.8 0V12a8.4 8.4 0 1 0-3.3 6.7"/></svg>
+          </button>
+        </div>
+        <div class="dock-panel" id="panel-sections" data-panel="sections" inert>
+          <a href="#about"><span class="p-num">1</span>About</a>
+          <a href="#work"><span class="p-num">2</span>Work</a>
+          <a href="#experience"><span class="p-num">3</span>Experience</a>
+          <a href="#skills"><span class="p-num">4</span>Skills</a>
+          <a href="#elsewhere"><span class="p-num">5</span>Elsewhere</a>
+          <a href="#education"><span class="p-num">6</span>Education</a>
+          <button type="button" class="p-back" data-back><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>Back</button>
+        </div>
+        <div class="dock-panel" id="panel-socials" data-panel="socials" inert>
+          <a href="https://github.com/LikithGS11" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub</a>
+          <a href="https://www.linkedin.com/in/likithgs/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V16M8 7.5v.01M12 16v-5.5m0 2.2c0-1.4 1-2.2 2.2-2.2s2 .8 2 2.2V16"/></svg>LinkedIn</a>
+          <a href="https://drive.google.com/uc?export=download&amp;id=1HeLCbZpgx1odJxhe2nA_XKTud23TaDZ2" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Résumé</a>
+          <a href="mailto:Likithmanju11@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>Email</a>
+          <button type="button" class="p-back" data-back><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>Back</button>
+        </div>
+      </nav>
+    </div>
+  </div>
+
+  <!-- revealed when the sheet scrolls away -->
+  <div class="field-space" id="fieldSpace" aria-hidden="true">
+    <p class="colophon">© <span id="year">2026</span> Likith G S</p>
+  </div>
+  <canvas class="field" id="field" aria-hidden="true"></canvas>
+
+  <script src="js/textures.js"></script>
+  <script src="js/glass.js"></script>
+  <script src="js/work-deck.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/sections.js"></script>
+</body>
+</html>
