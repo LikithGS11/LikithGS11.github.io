@@ -124,17 +124,26 @@
         <h2 class="section-title">Experience</h2>
         <ol class="section-body entries">
           <li class="entry reveal">
-            <p class="entry-meta">Dec 2025 – Present</p>
+            <p class="entry-meta">Dec 2025 – Nov 2026</p>
             <h3 class="entry-title">Software Engineer – Machine Learning</h3>
-            <p class="entry-org">EmageSoft · Full-time</p>
-            <p class="entry-text">Build visual anomaly detection systems that automatically flag industrial defects in video streams. Develop real-time object detection and tracking pipelines with YOLO and RF-DETR, processing 1080p video at 30+ FPS. Use SAM2 for data annotation and train classification and clustering models. Also build LLM-powered chatbots served with vLLM and Ollama.</p>
-            <ul class="tags"><li>Anomaly Detection</li><li>Computer Vision</li><li>YOLO / RF-DETR</li><li>SAM2</li><li>vLLM</li></ul>
+            <p class="entry-org">EmageSoft · Full-time · Bengaluru</p>
+            <ul class="entry-points">
+              <li>Developed an unsupervised anomaly detection system for visual inspection that learns only from normal production videos to detect product defects and missing components in real time.</li>
+              <li>Built a video-based machine speed monitoring system using a 3D CNN (R3D-18) to detect abnormal operating speeds and machine stoppages, trained only on normal footage through synthetic temporal resampling.</li>
+              <li>Engineered a real-time tube tracking and placement verification system using YOLO segmentation, ByteTrack and HSV colour calibration, reaching 95.8% mAP@50 at about 20 FPS on Full HD video.</li>
+              <li>Designed an automated video annotation pipeline combining SAM2, Grounding DINO and a local LLM to generate labelled datasets from text prompts and train YOLOv8 segmentation models.</li>
+              <li>Implemented process sequence verification pipelines that detect skipped, repeated and out-of-order steps in assembly operations.</li>
+              <li>Built an LLM-powered chatbot with vLLM and guardrails, letting users control platform workflows in natural language.</li>
+              <li>Created synthetic factory product videos with generative AI to support model testing and validation.</li>
+              <li>Managed end-to-end ML workflows: data collection, preprocessing, model development, tuning and evaluation.</li>
+            </ul>
+            <ul class="tags"><li>Anomaly Detection</li><li>Computer Vision</li><li>PyTorch</li><li>YOLO / RF-DETR</li><li>SAM2</li><li>Grounding DINO</li><li>vLLM</li></ul>
           </li>
           <li class="entry reveal">
             <p class="entry-meta">Sep 2025 – Nov 2025</p>
             <h3 class="entry-title">Software Engineer Intern</h3>
             <p class="entry-org">Codes Minds Software Consultancy · Internship</p>
-            <p class="entry-text">Engineered internal automation chatbots reducing manual communication time across cross-functional teams. Deployed client-facing FAQ chatbots improving customer support response efficiency by 40%. Built end-to-end lead-management pipelines integrating Google Forms, Sheets, Gmail, and Calendar via Zapier. Optimized onboarding workflows with automated follow-ups and lead-scoring logic.</p>
+            <p class="entry-text">Engineered internal automation chatbots reducing manual communication time across cross-functional teams. Deployed client-facing FAQ chatbots that sped up customer support responses. Built end-to-end lead-management pipelines integrating Google Forms, Sheets, Gmail, and Calendar via Zapier. Optimized onboarding workflows with automated follow-ups and lead-scoring logic.</p>
             <ul class="tags"><li>Chatbot Development</li><li>Automation</li><li>Zapier</li><li>Lead Management</li></ul>
           </li>
           <li class="entry reveal">
@@ -164,6 +173,16 @@
             <li class="reveal">
               <article class="project">
                 <div class="project-head">
+                  <h3 class="project-name"><a class="project-link" href="https://github.com/LikithGS11/citely-local" target="_blank" rel="noopener noreferrer">Citely — Local RAG with Cited Answers<svg class="arrow" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+                  <p class="project-date">Nov 2026</p>
+                </div>
+                <p class="project-text">Private document assistant that answers questions with links to the exact document and page. Hybrid search (pgvector + BM25), a local LLM through Ollama, OCR for scans and images, document versioning, and background processing with Celery.</p>
+                <ul class="tags"><li>Python</li><li>pgvector</li><li>BM25</li><li>Ollama</li><li>Celery</li><li>RAG</li></ul>
+              </article>
+            </li>
+            <li class="reveal">
+              <article class="project">
+                <div class="project-head">
                   <h3 class="project-name"><a class="project-link" href="https://github.com/LikithGS11" target="_blank" rel="noopener noreferrer">Lead Management Automation System<svg class="arrow" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
                   <p class="project-date">Nov 2025</p>
                 </div>
@@ -174,7 +193,7 @@
             <li class="reveal">
               <article class="project">
                 <div class="project-head">
-                  <h3 class="project-name"><a class="project-link" href="https://github.com/LikithGS11" target="_blank" rel="noopener noreferrer">RAG HR Chatbot<svg class="arrow" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+                  <h3 class="project-name"><a class="project-link" href="https://github.com/LikithGS11/RAG-HR-CHATBOT" target="_blank" rel="noopener noreferrer">RAG HR Chatbot<svg class="arrow" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
                   <p class="project-date">Sep 2025</p>
                 </div>
                 <p class="project-text">Developed intelligent HR assistant using Retrieval-Augmented Generation (RAG) pipeline for policy queries. Engineered document ingestion system with FAISS vector search and BM25 re-ranking for enhanced accuracy. Integrated Groq LLM to deliver context-aware responses via Streamlit interface. Containerized with Docker for seamless deployment and scalability.</p>
@@ -194,11 +213,11 @@
             <li class="reveal">
               <article class="project">
                 <div class="project-head">
-                  <h3 class="project-name"><a class="project-link" href="https://github.com/LikithGS11" target="_blank" rel="noopener noreferrer">VisionAI<svg class="arrow" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
-                  <p class="project-date">Apr 2025</p>
+                  <h3 class="project-name"><a class="project-link" href="https://github.com/LikithGS11/VISIONAI" target="_blank" rel="noopener noreferrer">VisionAI<svg class="arrow" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+                  <p class="project-date">Jul 2026</p>
                 </div>
-                <p class="project-text">Designed assistive technology app integrating real-time object detection using YOLOv8 and OpenCV. Implemented OCR for text recognition and voice feedback system for accessibility. Built Streamlit interface enabling visually impaired users to navigate environments independently. Optimized inference pipeline for real-time performance on standard hardware.</p>
-                <ul class="tags"><li>Python</li><li>YOLOv8</li><li>OpenCV</li><li>Streamlit</li></ul>
+                <p class="project-text">Team project: an AI assistant for blind and low-vision people. It describes photos, reads and translates text, warns about obstacles with direction and distance, recognises Indian rupee notes and coins, and speaks in 8 Indian languages. It can run fully offline with a local vision model.</p>
+                <ul class="tags"><li>Python</li><li>FastAPI</li><li>YOLO</li><li>OCR</li><li>Ollama</li><li>React</li></ul>
               </article>
             </li>
           </ul>
@@ -214,11 +233,11 @@
         <dl class="section-body skills reveal">
           <div>
             <dt>Computer vision</dt>
-            <dd>YOLO, RF-DETR, SAM2, OpenCV, object detection, object tracking, anomaly detection, image classification</dd>
+            <dd>YOLO, RF-DETR, SAM2, Grounding DINO, ByteTrack, OpenCV, object detection, object tracking, image segmentation, anomaly detection, video analytics, image classification</dd>
           </div>
           <div>
             <dt>AI &amp; machine learning</dt>
-            <dd>Machine learning, deep learning, TensorFlow, PyTorch, Scikit-Learn, NLP, LLMs, RAG pipelines, FAISS, BM25, LangChain, Hugging Face, prompt engineering, vLLM, Ollama</dd>
+            <dd>Machine learning, deep learning, TensorFlow, PyTorch, Scikit-Learn, NLP, LLMs, RAG pipelines, FAISS, BM25, LangChain, Hugging Face, prompt engineering, vLLM, Ollama, NeMo Guardrails, generative AI</dd>
           </div>
           <div>
             <dt>Programming &amp; backend</dt>
@@ -226,7 +245,7 @@
           </div>
           <div>
             <dt>Cloud, DevOps &amp; tools</dt>
-            <dd>AWS, Azure, GCP, Oracle Cloud, pricing &amp; integration, Docker, Git, GitHub, Git LFS, CI/CD basics</dd>
+            <dd>AWS, Azure, GCP, Oracle Cloud, pricing &amp; integration, Docker, CUDA, Git, GitHub, Git LFS, CI/CD basics</dd>
           </div>
           <div>
             <dt>Data &amp; system design</dt>

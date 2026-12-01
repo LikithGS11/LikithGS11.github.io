@@ -94,5 +94,8 @@ body { font-family: var(--body); font-size: 17px; line-height: 1.68; }
   :root { --title-size: 1.55rem; }
   .num { display: block; position: static; margin-bottom: .5rem; }
   #about .section-body > p:first-child { font-size: 1.3rem; }
+  /* keep the hero copy small enough to sit inside the sphere ring */
+  .hero-text { font-size: .875rem; line-height: 1.35rem; }
+  .role-line { font-size: .62rem; letter-spacing: .08em; margin-bottom: .45rem; }
   .life-item { grid-template-columns: 1fr; }
 }

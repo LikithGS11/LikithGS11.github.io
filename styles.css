@@ -211,6 +211,9 @@ svg {
 .entry-title { font-size: 1.125rem; }
 .entry-org { color: var(--muted); margin-top: .125rem; }
 .entry-text { margin-top: .875rem; line-height: 1.75; }
+.entry-points { margin-top: .875rem; display: grid; gap: .5rem; }
+.entry-points li { position: relative; padding-left: 1.125rem; line-height: 1.7; }
+.entry-points li::before { content: ""; position: absolute; left: 0; top: .72em; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
 
 .tags { display: flex; flex-wrap: wrap; gap: .375rem .5rem; margin-top: 1rem; }
 .tags li {

@@ -31,10 +31,15 @@
       <canvas class="ring" id="ring" aria-hidden="true"></canvas>
       <div class="hero-copy">
         <h1 class="signature"><span class="sr-only">Likith G S</span><span aria-hidden="true">Likith</span></h1>
-        <p class="hero-text">
-          <span class="role-line"><span class="role" id="role" data-roles="AI/ML Engineer|Computer Vision Engineer|LLM Developer">AI/ML Engineer</span></span>
-          Building AI that sees and understands, and LLM tools that make complex problems simple.
-        </p>
+        <p class="role-line"><span class="role" id="role" data-roles="AI/ML Engineer|Computer Vision Engineer|LLM Developer">AI/ML Engineer</span></p>
+        <!-- on phones this block moves below the sphere ring -->
+        <div class="hero-foot">
+          <p class="hero-text">Building AI that sees and understands, and LLM tools that make complex problems simple.</p>
+          <p class="hero-cta">
+            <a class="cta" href="https://drive.google.com/uc?export=download&amp;id=1HeLCbZpgx1odJxhe2nA_XKTud23TaDZ2" target="_blank" rel="noopener noreferrer">Download CV</a>
+            <a class="cta-link" href="mailto:Likithmanju11@gmail.com">Email me</a>
+          </p>
+        </div>
       </div>
     </header>
 
@@ -55,9 +60,25 @@
         <div class="section-body">
           <article class="work">
             <div class="work-head">
+              <img class="work-icon" data-sphere="12" alt="" width="36" height="36">
+              <div>
+                <h3 class="work-title"><a href="https://github.com/LikithGS11/citely-local" target="_blank" rel="noopener noreferrer">Citely<span class="ext" aria-hidden="true">↗</span></a></h3>
+                <p class="work-sub">Local RAG with cited answers · Nov 2026</p>
+              </div>
+            </div>
+            <p>A private document assistant that answers questions with links to the exact document and page. Hybrid search (pgvector + BM25), a local LLM through Ollama, OCR for scans and images, document versioning, and background processing with Celery.</p>
+            <div class="gallery">
+              <figure class="tile" data-tile="4">
+                <div class="window"><div class="dots"><i></i><i></i><i></i></div><p class="w-title">Citely</p><p class="w-stack">Python · pgvector · BM25 · Ollama · Celery · RAG</p></div>
+              </figure>
+            </div>
+          </article>
+
+          <article class="work">
+            <div class="work-head">
               <img class="work-icon" data-sphere="10" alt="" width="36" height="36">
               <div>
-                <h3 class="work-title"><a href="https://github.com/LikithGS11" target="_blank" rel="noopener noreferrer">RAG HR Chatbot<span class="ext" aria-hidden="true">↗</span></a></h3>
+                <h3 class="work-title"><a href="https://github.com/LikithGS11/RAG-HR-CHATBOT" target="_blank" rel="noopener noreferrer">RAG HR Chatbot<span class="ext" aria-hidden="true">↗</span></a></h3>
                 <p class="work-sub">Retrieval-augmented generation · Sep 2025</p>
               </div>
             </div>
@@ -74,14 +95,14 @@
             <div class="work-head">
               <img class="work-icon" data-sphere="9" alt="" width="36" height="36">
               <div>
-                <h3 class="work-title"><a href="https://github.com/LikithGS11" target="_blank" rel="noopener noreferrer">VisionAI<span class="ext" aria-hidden="true">↗</span></a></h3>
-                <p class="work-sub">Assistive computer vision · Apr 2025</p>
+                <h3 class="work-title"><a href="https://github.com/LikithGS11/VISIONAI" target="_blank" rel="noopener noreferrer">VisionAI<span class="ext" aria-hidden="true">↗</span></a></h3>
+                <p class="work-sub">Assistive computer vision · Team project · Jul 2026</p>
               </div>
             </div>
-            <p>An assistive app for visually impaired users. Real-time object detection with YOLOv8 and OpenCV, OCR for reading text and voice feedback, in a Streamlit interface tuned to run in real time on standard hardware.</p>
+            <p>An AI assistant for blind and low-vision people. It describes photos, reads and translates text, warns about obstacles with direction and distance, recognises Indian rupee notes and coins, and speaks in 8 Indian languages. It can run fully offline with a local vision model.</p>
             <div class="gallery">
               <figure class="tile" data-tile="0">
-                <div class="window"><div class="dots"><i></i><i></i><i></i></div><p class="w-title">VisionAI</p><p class="w-stack">Python · YOLOv8 · OpenCV · OCR · Streamlit</p></div>
+                <div class="window"><div class="dots"><i></i><i></i><i></i></div><p class="w-title">VisionAI</p><p class="w-stack">Python · FastAPI · YOLO · OCR · Ollama · React</p></div>
               </figure>
             </div>
           </article>
@@ -127,13 +148,22 @@
           <li class="tl-rail" aria-hidden="true"><span class="tl-fill"></span></li>
           <li class="tl-item">
             <span class="tl-dot" aria-hidden="true"></span>
-            <p class="tl-date">Dec 2025 – Now</p>
+            <p class="tl-date">Dec 2025 – Nov 2026</p>
             <h3 class="tl-role">Software Engineer – Machine Learning</h3>
-            <p class="tl-org">EmageSoft · Full-time</p>
-            <p class="tl-sum">Anomaly detection for industrial defects, real-time detection and tracking, and LLM chatbots.</p>
-            <ul class="tl-tags"><li>Anomaly Detection</li><li>Computer Vision</li><li>YOLO / RF-DETR</li><li>SAM2</li><li>vLLM</li></ul>
+            <p class="tl-org">EmageSoft · Full-time · Bengaluru</p>
+            <p class="tl-sum">Unsupervised visual anomaly detection, real-time tracking at 95.8% mAP@50, auto-annotation pipelines and an LLM workflow chatbot.</p>
+            <ul class="tl-tags"><li>Anomaly Detection</li><li>Computer Vision</li><li>PyTorch</li><li>YOLO / RF-DETR</li><li>SAM2</li><li>Grounding DINO</li><li>vLLM</li></ul>
             <button type="button" class="tl-more" aria-expanded="false"><span>Details</span><i aria-hidden="true"></i></button>
-            <div class="tl-detail"><div><p>Build visual anomaly detection systems that automatically flag industrial defects in video streams. Develop real-time object detection and tracking pipelines with YOLO and RF-DETR, processing 1080p video at 30+ FPS. Use SAM2 for data annotation and train classification and clustering models. Also build LLM-powered chatbots served with vLLM and Ollama.</p></div></div>
+            <div class="tl-detail"><div><ul class="tl-points">
+              <li>Developed an unsupervised anomaly detection system for visual inspection that learns only from normal production videos to detect product defects and missing components in real time.</li>
+              <li>Built a video-based machine speed monitoring system using a 3D CNN (R3D-18) to detect abnormal operating speeds and machine stoppages, trained only on normal footage through synthetic temporal resampling.</li>
+              <li>Engineered a real-time tube tracking and placement verification system using YOLO segmentation, ByteTrack and HSV colour calibration, reaching 95.8% mAP@50 at about 20 FPS on Full HD video.</li>
+              <li>Designed an automated video annotation pipeline combining SAM2, Grounding DINO and a local LLM to generate labelled datasets from text prompts and train YOLOv8 segmentation models.</li>
+              <li>Implemented process sequence verification pipelines that detect skipped, repeated and out-of-order steps in assembly operations.</li>
+              <li>Built an LLM-powered chatbot with vLLM and guardrails, letting users control platform workflows in natural language.</li>
+              <li>Created synthetic factory product videos with generative AI to support model testing and validation.</li>
+              <li>Managed end-to-end ML workflows: data collection, preprocessing, model development, tuning and evaluation.</li>
+            </ul></div></div>
           </li>
           <li class="tl-item">
             <span class="tl-dot" aria-hidden="true"></span>
@@ -143,7 +173,7 @@
             <p class="tl-sum">Automation and FAQ chatbots, and lead-management pipelines.</p>
             <ul class="tl-tags"><li>Chatbot Development</li><li>Automation</li><li>Zapier</li><li>Lead Management</li></ul>
             <button type="button" class="tl-more" aria-expanded="false"><span>Details</span><i aria-hidden="true"></i></button>
-            <div class="tl-detail"><div><p>Engineered internal automation chatbots reducing manual communication time across cross-functional teams. Deployed client-facing FAQ chatbots improving customer support response efficiency by 40%. Built end-to-end lead-management pipelines integrating Google Forms, Sheets, Gmail, and Calendar via Zapier. Optimized onboarding workflows with automated follow-ups and lead-scoring logic.</p></div></div>
+            <div class="tl-detail"><div><p>Engineered internal automation chatbots reducing manual communication time across cross-functional teams. Deployed client-facing FAQ chatbots that sped up customer support responses. Built end-to-end lead-management pipelines integrating Google Forms, Sheets, Gmail, and Calendar via Zapier. Optimized onboarding workflows with automated follow-ups and lead-scoring logic.</p></div></div>
           </li>
           <li class="tl-item">
             <span class="tl-dot" aria-hidden="true"></span>
@@ -174,11 +204,11 @@
         <div class="section-body skills-card">
           <div class="mq" data-dir="left">
             <p class="mq-label">Vision</p>
-            <ul class="mq-row"><li>YOLO</li><li>RF-DETR</li><li>SAM2</li><li>OpenCV</li><li>Object detection</li><li>Object tracking</li><li>Anomaly detection</li><li>Image classification</li></ul>
+            <ul class="mq-row"><li>YOLO</li><li>RF-DETR</li><li>SAM2</li><li>Grounding DINO</li><li>ByteTrack</li><li>OpenCV</li><li>Object detection</li><li>Object tracking</li><li>Segmentation</li><li>Anomaly detection</li><li>Video analytics</li></ul>
           </div>
           <div class="mq" data-dir="right">
             <p class="mq-label">AI &amp; ML</p>
-            <ul class="mq-row"><li>PyTorch</li><li>TensorFlow</li><li>Scikit-Learn</li><li>NLP</li><li>LLMs</li><li>RAG</li><li>FAISS</li><li>BM25</li><li>LangChain</li><li>Hugging Face</li><li>vLLM</li><li>Ollama</li></ul>
+            <ul class="mq-row"><li>PyTorch</li><li>TensorFlow</li><li>Scikit-Learn</li><li>NLP</li><li>LLMs</li><li>RAG</li><li>FAISS</li><li>BM25</li><li>LangChain</li><li>Hugging Face</li><li>vLLM</li><li>Ollama</li><li>NeMo Guardrails</li><li>Generative AI</li></ul>
           </div>
           <div class="mq" data-dir="left">
             <p class="mq-label">Backend</p>
@@ -186,7 +216,7 @@
           </div>
           <div class="mq" data-dir="right">
             <p class="mq-label">Cloud &amp; tools</p>
-            <ul class="mq-row"><li>AWS</li><li>Azure</li><li>GCP</li><li>Oracle Cloud</li><li>Docker</li><li>Git</li><li>GitHub</li><li>CI/CD basics</li></ul>
+            <ul class="mq-row"><li>AWS</li><li>Azure</li><li>GCP</li><li>Oracle Cloud</li><li>Docker</li><li>CUDA</li><li>Git</li><li>GitHub</li><li>CI/CD basics</li></ul>
           </div>
         </div>
       </section>

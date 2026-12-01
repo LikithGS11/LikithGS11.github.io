@@ -92,11 +92,28 @@ img, canvas, svg { display: block; }
 .role.is-out { opacity: 0; translate: 0 -.3em; }
 .role.is-pre { opacity: 0; translate: 0 .3em; transition: none; }
 
+/* CV button and email link under the intro */
+.hero-cta { display: flex; justify-content: center; align-items: center; gap: 1.25rem; margin-top: 1.4rem; }
+.cta {
+  display: inline-flex; align-items: center; height: 2.5rem; padding: 0 1.15rem;
+  border-radius: 999px; background: var(--ink); color: var(--page);
+  font-size: .875rem; font-weight: 500;
+  transition: opacity .2s, translate .25s var(--ease);
+}
+.cta:hover { opacity: .86; translate: 0 -1px; }
+.cta-link {
+  font-size: .875rem; font-weight: 500; color: var(--text);
+  background: linear-gradient(currentColor, currentColor) left bottom / 0 1px no-repeat; padding-bottom: 1px;
+  transition: background-size .3s var(--ease), color .2s;
+}
+.cta-link:hover { color: var(--ink); background-size: 100% 1px; }
+
 /* signature writes itself in, then the text settles */
 html.js .signature span[aria-hidden] { display: inline-block; clip-path: inset(-20% 100% -30% -10%); }
-html.js .hero-text { opacity: 0; translate: 0 6px; }
+html.js .role-line, html.js .hero-text, html.js .hero-cta { opacity: 0; translate: 0 6px; }
 html.js body.ready .signature span[aria-hidden] { animation: write 1.5s cubic-bezier(.45, .05, .3, 1) .25s forwards; }
-html.js body.ready .hero-text { transition: opacity .9s var(--ease) 1.05s, translate .9s var(--ease) 1.05s; opacity: 1; translate: 0 0; }
+html.js body.ready :is(.role-line, .hero-text) { transition: opacity .9s var(--ease) 1.05s, translate .9s var(--ease) 1.05s; opacity: 1; translate: 0 0; }
+html.js body.ready .hero-cta { transition: opacity .9s var(--ease) 1.25s, translate .9s var(--ease) 1.25s; opacity: 1; translate: 0 0; }
 @keyframes write { to { clip-path: inset(-20% -10% -30% -10%); } }
 
 /* ===== content column ===== */
@@ -266,7 +283,7 @@ html.js .reveal.in { opacity: 1; translate: 0 0; }
 
 @media (prefers-reduced-motion: reduce) {
   html.js .signature span[aria-hidden] { clip-path: none; }
-  html.js .hero-text, html.js .reveal, html.js .dock { opacity: 1; translate: 0 0; }
+  html.js .role-line, html.js .hero-text, html.js .hero-cta, html.js .reveal, html.js .dock { opacity: 1; translate: 0 0; }
   html.js .dock { translate: -50% 0; }
   html.js body.ready .signature span[aria-hidden], html.js body.ready .dock { animation: none; }
   .dock, .dock-panel, .dock-bar, .f-front, .f-paper, .tile canvas, .window { transition: none; }
@@ -274,8 +291,13 @@ html.js .reveal.in { opacity: 1; translate: 0 0; }
 
 /* ===== mobile ===== */
 @media (max-width: 640px) {
-  .hero { height: clamp(460px, 64svh, 560px); }
-  .hero-copy { max-width: 10.75rem; padding: 0; }
+  /* only the name and role sit inside the ring; the tagline and CV row go below it.
+     The ring is centred on the hero's middle, so the hero grows to make room. */
+  .hero { height: clamp(600px, 84svh, 700px); }
+  .hero-copy { position: static; max-width: 11rem; padding: 0; }
+  .signature { white-space: nowrap; }
+  .hero-foot { position: absolute; left: 1.5rem; right: 1.5rem; bottom: 1.25rem; z-index: 3; }
+  .hero-cta { margin-top: 1rem; }
   .signature { font-size: 2.9rem; margin-bottom: .2rem; }
   .hero-text { font-size: .875rem; line-height: 1.35rem; }
   body { font-size: 16px; }

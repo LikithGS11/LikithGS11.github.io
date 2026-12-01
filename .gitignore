@@ -13,3 +13,6 @@ desktop.ini
 
 # Local secrets, if any are ever added
 .env
+
+# Private planning notes (claims to avoid, employer project names)
+Updating_Skills.txt
