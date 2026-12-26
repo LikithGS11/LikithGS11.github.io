@@ -101,13 +101,13 @@
       it.addEventListener('mouseenter', () => highlight(it.dataset.k));
       it.addEventListener('focus', () => highlight(it.dataset.k));
     });
-    life.addEventListener('mouseleave', () => highlight('2'));
-    life.addEventListener('focusout', e => { if (!life.contains(e.relatedTarget)) highlight('2'); });
-    if (reduceMotion.matches || !('IntersectionObserver' in window)) { life.classList.add('drawn'); highlight('2'); return; }
+    life.addEventListener('mouseleave', () => highlight('3'));
+    life.addEventListener('focusout', e => { if (!life.contains(e.relatedTarget)) highlight('3'); });
+    if (reduceMotion.matches || !('IntersectionObserver' in window)) { life.classList.add('drawn'); highlight('3'); return; }
     const io = new IntersectionObserver(([e]) => {
       if (!e.isIntersecting) return;
       life.classList.add('drawn'); io.disconnect();
-      setTimeout(() => highlight('2'), 1300);                    // settle on the degree once the bars have drawn
+      setTimeout(() => highlight('3'), 1300);                    // settle on the degree once the bars have drawn
     }, { rootMargin: '0px 0px -20% 0px' });
     io.observe(life);
   })();
