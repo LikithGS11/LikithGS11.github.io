@@ -147,7 +147,8 @@
   }
   function measure() {
     step = Math.round(window.innerHeight * 0.55);                       // scroll distance per card
-    pinTop = Math.max(16, Math.round((window.innerHeight - deck.offsetHeight) / 2));
+    const room = window.innerHeight - deck.offsetHeight;
+    pinTop = Math.max(16, Math.round(Math.min(room / 2, room - 84)));   // centred, but clear of the floating dock
     deck.style.top = pinTop + 'px';
     track.style.height = (deck.offsetHeight + step * (n - 1)) + 'px';
     onScroll();

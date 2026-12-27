@@ -34,9 +34,9 @@
         <p class="role-line"><span class="role" id="role" data-roles="AI/ML Engineer|Computer Vision Engineer|LLM Developer">AI/ML Engineer</span></p>
         <!-- on phones this block moves below the sphere ring -->
         <div class="hero-foot">
-          <p class="hero-text">Building AI that sees and understands, and LLM tools that make complex problems simple.</p>
+          <p class="hero-text">Computer vision for industrial inspection, plus RAG apps and LLM chatbots.</p>
           <p class="hero-cta">
-            <a class="cta" href="https://drive.google.com/uc?export=download&amp;id=1HeLCbZpgx1odJxhe2nA_XKTud23TaDZ2" target="_blank" rel="noopener noreferrer">Download CV</a>
+            <a class="cta" href="https://drive.google.com/uc?export=download&amp;id=1Pb6Z1eK3aCdbu03QVvf2drO0aZgmMsnY" target="_blank" rel="noopener noreferrer">Download CV</a>
             <a class="cta-link" href="mailto:likithmanju11@gmail.com">Email me</a>
           </p>
         </div>
@@ -48,9 +48,8 @@
       <section class="section" id="about" aria-labelledby="h-about">
         <h2 class="section-title" id="h-about"><span class="num">1</span>About</h2>
         <div class="section-body">
-          <p>I work on computer vision and language models.</p>
-          <p>On the vision side, that's detection, tracking and segmentation on live video, plus anomaly detection that learns what normal looks like and flags anything that isn't. On the language side, it's chatbots and RAG systems that answer from real documents and show where each answer came from.</p>
-          <p>The part I care about most is what happens after the demo: making it fast, running it locally when it has to, and making sure it holds up on real data.</p>
+          <p>I'm an AI/ML engineer specialising in computer vision for industrial inspection.</p>
+          <p>I also build RAG apps and LLM chatbots that answer from real documents, and I like taking an idea all the way from data and training to an app people can use.</p>
         </div>
       </section>
 
@@ -68,9 +67,7 @@
             </div>
             <p>A private document assistant that answers questions with links to the exact document and page. Hybrid search (pgvector + BM25), a local LLM through Ollama, OCR for scans and images, document versioning, and background processing with Celery.</p>
             <div class="gallery">
-              <figure class="tile" data-tile="4">
-                <div class="window"><div class="dots"><i></i><i></i><i></i></div><p class="w-title">Citely</p><p class="w-stack">Python · pgvector · BM25 · Ollama · Celery · RAG</p></div>
-              </figure>
+              <figure class="tile tile-shot"><img src="assets/work/citely.webp" alt="Citely answering an HR policy question, with cards showing the source documents and pages it cited" width="1255" height="790" decoding="async" draggable="false"></figure>
             </div>
           </article>
 
@@ -82,11 +79,9 @@
                 <p class="work-sub">Multi-cloud pricing · May 2025</p>
               </div>
             </div>
-            <p>One place to compare pricing across AWS, GCP, Oracle, Azure, IBM and DigitalOcean. Live API data is combined with Excel datasets in a modular Python codebase, with an interactive Streamlit dashboard for side-by-side comparison.</p>
+            <p>One place to compare pricing across AWS, Azure, GCP and Oracle. Live API data is combined with Excel datasets in a modular Python codebase, with an interactive Streamlit dashboard for side-by-side comparison.</p>
             <div class="gallery">
-              <figure class="tile" data-tile="3">
-                <div class="window"><div class="dots"><i></i><i></i><i></i></div><p class="w-title">Cloud Pricing Aggregator</p><p class="w-stack">Python · Pandas · OpenPyXL · Streamlit</p></div>
-              </figure>
+              <figure class="tile tile-flow"><ol class="flow" aria-label="How the cloud pricing aggregator works"><li><b>Sources</b><span>Provider APIs + Excel</span></li><li><b>Python</b><span>Fetch and combine</span></li><li><b>Compare</b><span>Side by side</span></li><li><b>Dashboard</b><span>Streamlit</span></li></ol></figure>
             </div>
           </article>
 
@@ -98,11 +93,9 @@
                 <p class="work-sub">Assistive computer vision · Team project · Jul 2026</p>
               </div>
             </div>
-            <p>An AI assistant for blind and low-vision people. It describes photos, reads and translates text, warns about obstacles with direction and distance, recognises Indian rupee notes and coins, and speaks 8 languages. It can run fully offline with a local vision model.</p>
+            <p>Helps blind and low-vision users understand their surroundings through photos, voice and a live camera. Finds objects with their direction and distance, reads signs aloud and can run offline.</p>
             <div class="gallery">
-              <figure class="tile" data-tile="0">
-                <div class="window"><div class="dots"><i></i><i></i><i></i></div><p class="w-title">VisionAI</p><p class="w-stack">Python · FastAPI · YOLO · OCR · Ollama · React</p></div>
-              </figure>
+              <figure class="tile tile-shot"><img src="assets/work/visionai.webp" alt="VisionAI landing page beside a chat that describes a photo and gives walking directions" width="997" height="608" decoding="async" draggable="false"></figure>
             </div>
           </article>
 
@@ -116,9 +109,7 @@
             </div>
             <p>An end-to-end lead workflow across Google Forms, Sheets, Gmail and Calendar through Zapier. Custom lead scoring for segmentation and priority routing, conditional email sequences that handle incomplete data and time zones, sales-rep assignment and automated calendar reminders.</p>
             <div class="gallery">
-              <figure class="tile" data-tile="1">
-                <div class="window"><div class="dots"><i></i><i></i><i></i></div><p class="w-title">Lead Management Automation</p><p class="w-stack">Zapier · Google Forms · Sheets · Gmail · Calendar</p></div>
-              </figure>
+              <figure class="tile tile-flow"><ol class="flow" aria-label="How the lead automation works"><li><b>Capture</b><span>Google Forms</span></li><li><b>Score</b><span>Sheets + Zapier</span></li><li><b>Email</b><span>Gmail</span></li><li><b>Follow up</b><span>Calendar</span></li></ol></figure>
             </div>
           </article>
 
@@ -131,11 +122,9 @@
               </div>
             </div>
             <p>An HR assistant that answers policy questions from company documents. Hybrid FAISS and BM25 search finds the passages, a cross-encoder re-ranks them, then a Groq-hosted LLM writes a context-aware answer in a Streamlit interface. Containerised with Docker.</p>
-            <!-- To use a real screenshot, replace this <figure> with <img class="shot" src="assets/work/rag.png" alt="…"> -->
+            <!-- To use a real screenshot, copy the tile-shot <figure> from Citely above -->
             <div class="gallery">
-              <figure class="tile" data-tile="2">
-                <div class="window"><div class="dots"><i></i><i></i><i></i></div><p class="w-title">RAG HR Chatbot</p><p class="w-stack">Python · Streamlit · FAISS · BM25 · Groq LLM · Docker</p></div>
-              </figure>
+              <figure class="tile tile-flow"><ol class="flow" aria-label="How the HR chatbot works"><li><b>Search</b><span>FAISS + BM25</span></li><li><b>Re-rank</b><span>Cross-encoder</span></li><li><b>Answer</b><span>Groq LLM</span></li><li><b>Chat</b><span>Streamlit</span></li></ol></figure>
             </div>
           </article>
         </div>
@@ -151,18 +140,15 @@
             <p class="tl-date">Jan 2026 – Nov 2026</p>
             <h3 class="tl-role">Software Engineer – Machine Learning</h3>
             <p class="tl-org">EmageSoft · Full-time · Bengaluru</p>
-            <p class="tl-sum">Unsupervised visual anomaly detection, real-time tracking at 95.8% mAP@50, auto-annotation pipelines and an LLM workflow chatbot.</p>
+            <p class="tl-sum">PatchCore-based video anomaly detection, real-time object tracking, data annotation pipelines and an LLM workflow chatbot.</p>
             <ul class="tl-tags"><li>Anomaly Detection</li><li>Computer Vision</li><li>PyTorch</li><li>YOLO / RF-DETR</li><li>SAM2</li><li>Grounding DINO</li><li>vLLM</li></ul>
             <button type="button" class="tl-more" aria-expanded="false"><span>Details</span><i aria-hidden="true"></i></button>
             <div class="tl-detail"><div><ul class="tl-points">
-              <li>Developed an unsupervised anomaly detection system for visual inspection that learns only from normal production videos to detect product defects and missing components in real time.</li>
-              <li>Built a video-based machine speed monitoring system using a 3D CNN (R3D-18) to detect abnormal operating speeds and machine stoppages, trained only on normal footage through synthetic temporal resampling.</li>
-              <li>Engineered a real-time tube tracking and placement verification system using YOLO segmentation, ByteTrack and HSV colour calibration, reaching 95.8% mAP@50 at about 20 FPS on Full HD video.</li>
-              <li>Designed an automated video annotation pipeline combining SAM2, Grounding DINO and a local LLM to generate labelled datasets from text prompts and train YOLOv8 segmentation models.</li>
-              <li>Implemented process sequence verification pipelines that detect skipped, repeated and out-of-order steps in assembly operations.</li>
-              <li>Built an LLM-powered chatbot with vLLM and guardrails, letting users control platform workflows in natural language.</li>
-              <li>Created synthetic factory product videos with generative AI to support model testing and validation.</li>
-              <li>Managed end-to-end ML workflows: data collection, preprocessing, model development, tuning and evaluation.</li>
+              <li>Built a PatchCore-based video anomaly detection system that learns only from normal production footage and flags product defects and missing parts, so no defect samples are needed for training.</li>
+              <li>Engineered real-time tube tracking and placement checks on live video using YOLO segmentation and ByteTrack.</li>
+              <li>Trained a 3D CNN (R3D-18) to detect abnormal machine speeds and stoppages from video.</li>
+              <li>Designed a data annotation pipeline with SAM2, Grounding DINO and a local LLM to reduce manual labelling work.</li>
+              <li>Created an LLM chatbot with vLLM and guardrails so users can control platform workflows in plain language.</li>
             </ul></div></div>
           </li>
           <li class="tl-item">
@@ -173,7 +159,11 @@
             <p class="tl-sum">Automation and FAQ chatbots, and lead-management pipelines.</p>
             <ul class="tl-tags"><li>Chatbot Development</li><li>Automation</li><li>Zapier</li><li>Lead Management</li></ul>
             <button type="button" class="tl-more" aria-expanded="false"><span>Details</span><i aria-hidden="true"></i></button>
-            <div class="tl-detail"><div><p>Engineered internal automation chatbots reducing manual communication time across cross-functional teams. Deployed client-facing FAQ chatbots that sped up customer support responses. Built end-to-end lead-management pipelines integrating Google Forms, Sheets, Gmail, and Calendar via Zapier. Optimized onboarding workflows with automated follow-ups and lead-scoring logic.</p></div></div>
+            <div class="tl-detail"><div><ul class="tl-points">
+              <li>Built an internal HR chatbot that answers employee questions on leave, payroll and benefits from company policy documents, using FAISS and BM25 search with Llama 3.1.</li>
+              <li>Developed a website FAQ chatbot with Flask and the Gemini API, with preset answers for common questions as a fallback.</li>
+              <li>Automated lead handling with Zapier, linking Google Forms, Sheets, Gmail and Calendar for scoring and follow-ups.</li>
+            </ul></div></div>
           </li>
           <li class="tl-item">
             <span class="tl-dot" aria-hidden="true"></span>
@@ -183,7 +173,10 @@
             <p class="tl-sum">Multi-cloud pricing aggregator, and NOC and SOC security research.</p>
             <ul class="tl-tags"><li>Python</li><li>REST APIs</li><li>Cloud Platforms</li><li>NOC &amp; SOC Security</li></ul>
             <button type="button" class="tl-more" aria-expanded="false"><span>Details</span><i aria-hidden="true"></i></button>
-            <div class="tl-detail"><div><p>Developed cloud aggregator platform using Python and REST APIs for multi-provider cost comparison. Integrated real-time pricing data from AWS, Azure, Oracle, and GCP into unified dashboard. Researched Network Operations Center (NOC) and Security Operations Center (SOC) best practices. Contributed to cloud infrastructure security framework recommendations.</p></div></div>
+            <div class="tl-detail"><div><ul class="tl-points">
+              <li>Helped build a Python platform that uses REST APIs to compare prices across AWS, Azure, GCP and Oracle.</li>
+              <li>Researched CRM systems, and NOC and SOC practices for monitoring and securing cloud infrastructure.</li>
+            </ul></div></div>
           </li>
           <li class="tl-item">
             <span class="tl-dot" aria-hidden="true"></span>
@@ -193,7 +186,11 @@
             <p class="tl-sum">CNN image classification, deep learning and NLP.</p>
             <ul class="tl-tags"><li>Deep Learning</li><li>Computer Vision</li><li>NLP</li><li>TensorFlow</li></ul>
             <button type="button" class="tl-more" aria-expanded="false"><span>Details</span><i aria-hidden="true"></i></button>
-            <div class="tl-detail"><div><p>Developed CNN-based image classification models using TensorFlow and Keras. Applied deep learning to computer vision tasks, including object detection and recognition. Worked across supervised and unsupervised learning, NLP, and neural network architectures. Improved model performance through optimization and hyperparameter tuning.</p></div></div>
+            <div class="tl-detail"><div><ul class="tl-points">
+              <li>Built CNN-based image classification models using TensorFlow and Keras.</li>
+              <li>Worked on object detection and recognition tasks using deep learning.</li>
+              <li>Improved model performance through optimisation and hyperparameter tuning.</li>
+            </ul></div></div>
           </li>
         </ol>
       </section>
@@ -204,7 +201,7 @@
         <div class="section-body skills-card">
           <div class="mq" data-dir="left">
             <p class="mq-label">Vision</p>
-            <ul class="mq-row"><li>YOLO</li><li>RF-DETR</li><li>SAM2</li><li>Grounding DINO</li><li>ByteTrack</li><li>OpenCV</li><li>Object detection</li><li>Object tracking</li><li>Segmentation</li><li>Anomaly detection</li><li>Video analytics</li></ul>
+            <ul class="mq-row"><li>YOLO</li><li>RF-DETR</li><li>SAM2</li><li>Grounding DINO</li><li>ByteTrack</li><li>PatchCore</li><li>OpenCV</li><li>Object detection</li><li>Object tracking</li><li>Segmentation</li><li>Anomaly detection</li><li>Video analytics</li></ul>
           </div>
           <div class="mq" data-dir="right">
             <p class="mq-label">AI &amp; ML</p>
@@ -230,7 +227,7 @@
             <li><a class="folder" href="https://github.com/LikithGS11" target="_blank" rel="noopener noreferrer"><span class="f-back"></span><span class="f-paper"></span><span class="f-front"><span class="f-label">GitHub</span></span></a></li>
             <li><a class="folder" href="https://www.linkedin.com/in/likithgs/" target="_blank" rel="noopener noreferrer"><span class="f-back"></span><span class="f-paper"></span><span class="f-front"><span class="f-label">LinkedIn</span></span></a></li>
             <li><a class="folder" href="mailto:likithmanju11@gmail.com"><span class="f-back"></span><span class="f-paper"></span><span class="f-front"><span class="f-label">Email</span></span></a></li>
-            <li><a class="folder" href="https://drive.google.com/uc?export=download&amp;id=1HeLCbZpgx1odJxhe2nA_XKTud23TaDZ2" target="_blank" rel="noopener noreferrer"><span class="f-back"></span><span class="f-paper"></span><span class="f-front"><span class="f-label">Résumé</span></span></a></li>
+            <li><a class="folder" href="https://drive.google.com/uc?export=download&amp;id=1Pb6Z1eK3aCdbu03QVvf2drO0aZgmMsnY" target="_blank" rel="noopener noreferrer"><span class="f-back"></span><span class="f-paper"></span><span class="f-front"><span class="f-label">Résumé</span></span></a></li>
           </ul>
         </div>
       </section>
@@ -255,7 +252,7 @@
             </li>
             <li class="life-item" data-k="2" tabindex="0">
               <p class="life-date">2021 – 2025</p>
-              <div><p class="life-main">B.E. Information Science and Engineering</p><p class="life-sub">MVJ College of Engineering · Bengaluru · CGPA 7.8</p></div>
+              <div><p class="life-main">B.E. Information Science and Engineering</p><p class="life-sub">MVJ College of Engineering · Bengaluru · CGPA 7.76</p></div>
             </li>
             <li class="life-item" data-k="1" tabindex="0">
               <p class="life-date">2019 – 2021</p>
@@ -300,7 +297,7 @@
         <div class="dock-panel" id="panel-socials" data-panel="socials" inert>
           <a href="https://github.com/LikithGS11" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub</a>
           <a href="https://www.linkedin.com/in/likithgs/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V16M8 7.5v.01M12 16v-5.5m0 2.2c0-1.4 1-2.2 2.2-2.2s2 .8 2 2.2V16"/></svg>LinkedIn</a>
-          <a href="https://drive.google.com/uc?export=download&amp;id=1HeLCbZpgx1odJxhe2nA_XKTud23TaDZ2" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Résumé</a>
+          <a href="https://drive.google.com/uc?export=download&amp;id=1Pb6Z1eK3aCdbu03QVvf2drO0aZgmMsnY" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Résumé</a>
           <a href="mailto:likithmanju11@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>Email</a>
           <button type="button" class="p-back" data-back><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>Back</button>
         </div>
